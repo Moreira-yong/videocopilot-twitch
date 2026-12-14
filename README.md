@@ -69,3 +69,4 @@ Playback stops at once and the output returns to idle, so you can cut to a clean
 Videocopilot Twitch is a third-party tool for streamers and is not affiliated with Twitch Interactive or Adobe. Twitch and Adobe are trademarks of their respective owners. Feature availability may change between releases.
 
 <!-- m:e2701fa7ee -->
+
